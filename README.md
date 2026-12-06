@@ -1,33 +1,29 @@
 [![Build Status](https://travis-ci.org/freddiefujiwara/prisma.svg?branch=master)](https://travis-ci.org/freddiefujiwara/prisma)
 
-# 実践リスクベーステスト-PRISMAメソッド-
+# Practical Risk-Based Testing: The PRISMA Method
 
-著:Drs. Erik P.W.M. van Veenendaal CISA/訳:藤原史和
+Written by Drs. Erik P.W.M. van Veenendaal, CISA. Translated into Japanese by Fumikazu Fujiwara.
 
-システムテストフェーズに入る前のアクティビティつまり開発や単体、結合テストは遅延することはよくあることです。
+Development, unit tests, and integration tests often run late. That leaves less time for system testing and puts the test team under pressure. But you still need to test on time and do the job well. How do you decide what to test first?
 
-その結果、システムテストフェーズにしわ寄せがゆき、大きなプレッシャーの中で実施しなければなりません。
+## Contents
 
-しかし、テストをすること自体をやめたり、遅らせたり、ましてや手抜きテストなどできません。
+* [1. Introduction](1.Intoroduction.md)
+* [2. Product risk management](2.ProductRiskManagement.md)
+* [3. Good enough testing](3.GoodEnoughTesting.md)
+* [4. The testing challenge](4.TheTestingChellenge.md)
+* [5. Find the most important parts of the product](5.TheMostImportantPartsOfTheProduct.md)
+* [6. Find the weakest parts of the product](6.TheWorstAreaOfTheProduct.md)
+* [7. The PRISMA process](7.ThePRISMAProcess.md)
+* [8. PRISMA in real projects](8.PracticalExperiences.md)
+* [9. References](9.Referrences.md)
+* [10. About the author](10.Biography.md)
 
-さてあなたは、この状況をどう乗り切りますか？
+The original author agreed to let me translate and publish [Practical Risk-Based Testing - Product RISk MAnagement: the PRISMA](http://www.erikvanveenendaal.nl/NL/files/e-book%20PRISMA.pdf).
 
-## 目次
+## Read the Japanese translation
 
-* [1.イントロダクション](1.Intoroduction.md)
-* [2.製品リスク管理](2.ProductRiskManagement.md)
-* [3.十分なテスト](3.GoodEnoughTesting.md)
-* [4.テストフェーズにおける課題](4.TheTestingChellenge.md)
-* [5.製品の最重要部分を見つける](5.TheMostImportantPartsOfTheProduct.md)
-* [6.製品の最も悪い部分を見つける](6.TheWorstAreaOfTheProduct.md)
-* [7.PRISMAプロセス](7.ThePRISMAProcess.md)
-* [8.PRISMAの実プロジェクトでの有効性](8.PracticalExperiences.md)
-* [9.リファレンス](9.Referrences.md)
-* [10.原著者に関して](10.Biography.md)
-
-※[Practical Risk-Based Testing - Product RISk MAnagement: the PRISMA](http://www.erikvanveenendaal.nl/NL/files/e-book%20PRISMA.pdf)の原著者から翻訳と公開に関する契約を締結し翻訳しています。
-
-* PDF版は[こちら](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.pdf)
-* EPUB版は[こちら](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.epub)
-* Word版は[こちら](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.docx)
-* HTML版は[こちら](https://freddiefujiwara.github.io/prisma/)
+* [PDF](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.pdf)
+* [EPUB](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.epub)
+* [Word](https://github.com/freddiefujiwara/prisma/raw/gh-pages/master-prisma.docx)
+* [HTML](https://freddiefujiwara.github.io/prisma/)
